@@ -1,0 +1,70 @@
+#EXTM3U
+#EXTINF:-1,France 24 English (360p)
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_500.m3u8
+
+#EXTINF:-1 tvg-id="hbo.us" tvg-name="US| HBO EAST HD" tvg-logo="https://lo1.in/usa/hea.png" group-title="AM | USA CINEMA",US| HBO EAST HD
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/32209.ts
+#EXTINF:-1 tvg-id="hbowest.us" tvg-name="US| HBO WEST HD" tvg-logo="https://lo1.in/usa/hbw.png" group-title="AM | USA CINEMA",US| HBO WEST HD
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/32210.ts
+#EXTINF:-1 tvg-id="360north.us" tvg-name="US| HBO HITS [EAST]" tvg-logo="https://lo1.in/MALAY/hbohit.png" group-title="AM | USA CINEMA",US| HBO HITS [EAST]
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/32208.ts
+#EXTINF:-1 tvg-id="hbocomedy.us" tvg-name="US| HBO COMEDY EAST FHD" tvg-logo="https://lo1.in/usa/hbc.png" group-title="AM | USA CINEMA",US| HBO COMEDY EAST FHD
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/2219.ts
+#EXTINF:-1 tvg-id="hbozone.us" tvg-name="US| HBO ZONE [EAST ]" tvg-logo="https://lo1.in/usa/hbz.png" group-title="AM | USA CINEMA",US| HBO ZONE [EAST ]
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/2221.ts
+#EXTINF:-1 tvg-id="hbosignature.us" tvg-name="US| HBO SIGNATURE HD [WEST]" tvg-logo="https://lo1.in/usa/hbo.png" group-title="AM | USA CINEMA",US| HBO SIGNATURE HD [WEST]
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/5294.ts
+#EXTINF:-1 tvg-id="" tvg-name="US| SYFY HD [WEST]" tvg-logo="https://lo1.in/us/flg.png" group-title="AM | USA CINEMA",US| SYFY HD [WEST]
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/5281.ts
+#EXTINF:-1 tvg-id="tbs.us" tvg-name="US| TBS EAST HD" tvg-logo="https://lo1.in/us/tbs.png" group-title="AM | USA CINEMA",US| TBS EAST HD
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/31897.ts
+#EXTINF:-1 tvg-id="showtime.us" tvg-name="US| SHOWTIME EAST HD" tvg-logo="https://lo1.in/usa/smee.png" group-title="AM | USA CINEMA",US| SHOWTIME EAST HD
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/32185.ts
+#EXTINF:-1 tvg-id="showtimewest.us" tvg-name="US| SHOWTIME HD [WEST]" tvg-logo="https://lo1.in/us/shwt.png" group-title="AM | USA CINEMA",US| SHOWTIME HD [WEST]
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/5298.ts
+#EXTINF:-1 tvg-id="showtime2.us" tvg-name="US| SHOWTIME 2 EAST" tvg-logo="https://lo1.in/us/shwt.png" group-title="AM | USA CINEMA",US| SHOWTIME 2 EAST
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/32184.ts
+#EXTINF:-1 tvg-id="showtime2.us" tvg-name="US| SHOWTIME 2 (West)" tvg-logo="https://lo1.in/us/shwt.png" group-title="AM | USA CINEMA",US| SHOWTIME 2 (West)
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/907689.ts
+#EXTINF:-1 tvg-id="showtimeextreme.us" tvg-name="US| SHOWTIME EXTREME EAST HD" tvg-logo="https://lo1.in/usa/sex.png" group-title="AM | USA CINEMA",US| SHOWTIME EXTREME EAST HD
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/32183.ts
+#EXTINF:-1 tvg-id="showtimeextreme.us" tvg-name="US| SHOWTIME EXTREME HD [WEST]" tvg-logo="https://lo1.in/us/shwt.png" group-title="AM | USA CINEMA",US| SHOWTIME EXTREME HD [WEST]
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/5297.ts
+#EXTINF:-1 tvg-id="showtimenext.us" tvg-name="US| SHOWTIME NEXT EAST" tvg-logo="https://lo1.in/usa/stxn.png" group-title="AM | USA CINEMA",US| SHOWTIME NEXT EAST
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/50574.ts
+#EXTINF:-1 tvg-id="showtimenext.us" tvg-name="US| SHOWTIME NEXT (West)" tvg-logo="https://lo1.in/usa/stxn.png" group-title="AM | USA CINEMA",US| SHOWTIME NEXT (West)
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/907688.ts
+#EXTINF:-1 tvg-id="" tvg-name="US| CW 38 (WNOL) NEW ORLEANS" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 38 (WNOL) NEW ORLEANS
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/1226428.ts
+#EXTINF:-1 tvg-id="" tvg-name="US| CW 39 (WSFL-TV) MIAMI" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 39 (WSFL-TV) MIAMI
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/5323.ts
+#EXTINF:-1 tvg-id="" tvg-name="US| CW 39 (KIAH) HOUSTON" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 39 (KIAH) HOUSTON
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/33115.ts
+#EXTINF:-1 tvg-id="cw44wtog.us" tvg-name="US| CW 44 (WTOG) ST. PETERSBURG" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 44 (WTOG) ST. PETERSBURG
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/32946.ts
+#EXTINF:-1 tvg-id="cw44kbcw.us" tvg-name="US| CW 44 (KBCW) SAN FRANCISCO" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 44 (KBCW) SAN FRANCISCO
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/33116.ts
+#EXTINF:-1 tvg-id="cw46wxcw.us" tvg-name="US| CW 46 (WXCW) FORT MYERS" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 46 (WXCW) FORT MYERS
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/32951.ts
+#EXTINF:-1 tvg-id="" tvg-name="US| CW 50 (WKBD) DETROIT" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 50 (WKBD) DETROIT
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/33117.ts
+#EXTINF:-1 tvg-id="cw53wwho.us" tvg-name="US| CW 53 (WWHO) COLUMBUS" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 53 (WWHO) COLUMBUS
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/33118.ts
+#EXTINF:-1 tvg-id="cw54wnuv.us" tvg-name="US| CW 54 (WNUV) BALTIMORE" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 54 (WNUV) BALTIMORE
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/33119.ts
+#EXTINF:-1 tvg-id="cw56wlvi.us" tvg-name="US| CW 56 (WLVI) BOSTON" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 56 (WLVI) BOSTON
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/32940.ts
+#EXTINF:-1 tvg-id="cw57wpsg.us" tvg-name="US| CW 57 (WPSG) PHILADELPHIA" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 57 (WPSG) PHILADELPHIA
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/33120.ts
+#EXTINF:-1 tvg-id="" tvg-name="US| CW 58 (WBKI-DT) LOUISVILLE" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 58 (WBKI-DT) LOUISVILLE
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/32950.ts
+#EXTINF:-1 tvg-id="cw58wnab.us" tvg-name="US| CW 58 (WNAB) NASHVILLE" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 58 (WNAB) NASHVILLE
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/33121.ts
+#EXTINF:-1 tvg-id="" tvg-name="US| CW 59 (KFRE) FRESNO/VISALIA" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 59 (KFRE) FRESNO/VISALIA
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/33024.ts
+#EXTINF:-1 tvg-id="cw69wupa.us" tvg-name="US| CW 69 (WUPA) ATLANTA" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW 69 (WUPA) ATLANTA
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/33122.ts
+#EXTINF:-1 tvg-id="" tvg-name="US| CW (WMYD)" tvg-logo="https://lo1.in/us/cww.png" group-title="AM | USA CW",US| CW (WMYD)
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/1076592.ts
+#EXTINF:-1 tvg-id="yestv.ca" tvg-name="CA| YES TV HD" tvg-logo="https://lo1.in/ca/yes0.png" group-title="AM | CANADA GENERAL",CA| YES TV HD
+http://qsweehku.drslab.org/live/MAG5SKD71U4/H3LG1XKK/31793.ts
